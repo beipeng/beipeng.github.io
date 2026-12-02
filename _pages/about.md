@@ -16,6 +16,8 @@ My research focuses mainly on (deep) reinforcement learning, multi-agent systems
 
 
 # Recent News
+* DEC 2026: Our paper [PXtal: Learning to Align Powder X-Ray Diffraction and Crystal Structures under Information Asymmetry across Modalities](https://arxiv.org/abs/2610.10653) has been accepted to AAAI 2027.
+
 * AUG 2026: Our papers [Evaluating Criterion-Conditioned Behaviour of Large Language Models in
 Content Moderation](https://arxiv.org/abs/2609.03814) and [Online Self-Weighted Fine-Tuning](https://arxiv.org/abs/2609.00734) have been accepted to Findings of EMNLP 2026.
   
